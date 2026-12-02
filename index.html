@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aníbal Arquitetura - Projetos de cenografia, cenários para cinema, eventos e produções audiovisuais.">
+    <title>Aníbal Arquitetura | Cenografia e Arquitetura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>Aníbal Arquitetura</h1>
+        <p class="slogan">Do primeiro traço à construção de novos mundos.</p>
+        <img class="banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BPowDIMN79Y4wYb-eR82FVAv3O7lXx-kzgk806BzmCG43eBANAd0BPZ-&s=10" width="450" height="300">
+    </header>
+
+    <!-- MENU -->
+    <nav class="menu" aria-label="Principal">
+        <a href="#cinema">Cinema</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#arquitetura">Arquitetura</a>
+        <a href="#exposicoes">Exposições</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contatos">Contatos</a>
+    </nav>
+
+    <main>
+
+        <!-- CINEMA -->
+        <section id="cinema">
+            <h2>Cinema</h2>
+            <div class="produtos">
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Cenografia para cinema">
+                    <img src="https://i.pinimg.com/736x/5d/d0/14/5dd014358f16b1575dea9f1b03d58735--studio-design-cinematography.jpg" alt="Cenografia para cinema" width="220" height="260">
+                    <p>Cenografia para cinema</p>
+                </div>
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Cenografia de palco">
+                    <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=85" alt="Estrutura de produção e palco" width="220" height="260">
+                    <p>Cenografia de palco</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTOS -->
+        <section id="eventos">
+            <h2>Eventos</h2>
+            <div class="produtos">
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Espaços para eventos">
+                    <img src="https://www.jmkdesign.com.br/imagens/informacoes/cenografia-eventos-01.webp" alt="Espaço preparado para evento" width="220" height="260">
+                    <p>Espaços para eventos</p>
+                </div>
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Experiências e eventos">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85" alt="Ambiente decorado para evento" width="220" height="260">
+                    <p>Experiências e eventos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARQUITETURA -->
+        <section id="arquitetura">
+            <h2>Arquitetura</h2>
+            <div class="produtos">
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Arquitetura de interiores">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Projeto de interiores" width="220" height="260">
+                    <p>Arquitetura de interiores</p>
+                </div>
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Concepção de ambientes">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Ambiente arquitetônico contemporâneo" width="220" height="260">
+                    <p>Concepção de ambientes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPOSIÇÕES -->
+        <section id="exposicoes">
+            <h2>Exposições</h2>
+            <div class="produtos">
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Espaços expositivos">
+                    <img src="https://arquitetura.vivadecora.com.br/wp-content/uploads/2018/08/arquitetura-promocional-quiosque-222.jpg" alt="Exposição artística" width="220" height="260">
+                    <p>Espaços expositivos</p>
+                </div>
+                <div class="produto" role="button" tabindex="0" aria-pressed="false" data-nome="Espaços criativos">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Espaço criativo e cenográfico" width="220" height="260">
+                    <p>Espaços criativos</p>
+                </div>
+            </div>
+            <p class="aviso">Imagens ilustrativas utilizadas como referências visuais.</p>
+        </section>
+
+        <!-- ORÇAMENTO -->
+        <section id="orcamento">
+            <div class="pedido">
+                <h2>Seu orçamento</h2>
+
+                <div id="listaPedido">
+                    <p>Nenhum serviço selecionado. Clique nas imagens acima.</p>
+                </div>
+
+                <div class="pedido-form">
+                    <p class="total" id="total" aria-live="polite"></p>
+
+                    <label for="nomeCliente">Seu nome</label>
+                    <input type="text" id="nomeCliente" placeholder="Digite seu nome" autocomplete="name">
+
+                    <label for="contatoCliente">WhatsApp ou e-mail</label>
+                    <input type="text" id="contatoCliente" placeholder="(31) 99999-9999" autocomplete="off">
+
+                    <button type="button" id="finalizar">Solicitar orçamento</button>
+
+                    <div class="resultado" id="resultado" role="status"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATOS -->
+        <section id="contatos">
+            <h2>Contatos</h2>
+            <p>E-mail: contato@anibalarquitetura.com.br</p>
+            <p>Av. do Compasso, 456, sala 12 – Centro, Santa Luzia – MG, 33000-000</p>
+            <p>Seg a sex: 9h às 18h. Sáb: com agendamento.</p>
+            <p><a href="https://www.ifmg.edu.br/santaluzia" target="_blank" rel="noopener">IFMG Campus Santa Luzia</a>, parceiro em projetos de extensão</p>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>© 2026 Aníbal Arquitetura. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
